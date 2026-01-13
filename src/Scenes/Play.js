@@ -6,6 +6,7 @@ constructor() {
 
     init(stats)
     {
+        console.log("Play: Init")
         this.hp = stats.hp
         this.exp = stats.exp
     }
